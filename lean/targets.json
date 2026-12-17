@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-105741-8EA3-ErdosPomeranceSmoothMatchingEndpointDensityOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fed455779399b1156f44b67a33590a7bcb9cce6c8653ec3fa47203066cb20e2f",
+      "source": {
+        "revision": "6ce1971bb10578026f765d274cc53460d14e3b5a",
+        "path": "README.md",
+        "sha256": "73bce7e18683401a1c90abf29e2b74b965001f08ccc7f0a33b9a1fcd2c0c4e43",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6 (Other Problems), printed p. 160 (PDF p. 14), paragraph defining the least matching endpoint for logarithmically smooth integers, final question, almost-all clause.",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed the almost-all question in their 1980 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $f(n)$ be the least integer $M\\ge n$ such that each integer $d$ from $1$ to $n$ can be assigned a multiple $b(d)$ in $(n,M]$, with distinct integers assigned distinct multiples. Let $f_0(n)$ be the least endpoint for the same matching requirement restricted to those integers $d$ whose every prime divisor $p$ satisfies $p\\le\\log n$.\n\nDoes the set of positive integers $n$ for which $f_0(n)=f(n)$ have natural density one? In other words, does the following limit hold as $X$ tends to infinity through the positive integers?\n\n$$\n\\lim_{X\\to\\infty}\\frac{\\#\\bigl\\{n\\in\\mathbb{N}\\mid 1\\le n\\le X,\\ f_0(n)=f(n)\\bigr\\}}{X}=1.\n$$",
+          "title": "Equality of smooth and full matching endpoints for almost all positive integers",
+          "value": "This formalizes the almost-all clause as the natural-density-one assertion for equality of the two least matching endpoints among positive integers. The paper also poses a separate question about equality for all sufficiently large integers."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $f(n)$ 为满足以下条件的最小整数 $M\\ge n$。对从 $1$ 到 $n$ 的每个整数 $d$，都能在 $(n,M]$ 中为它选取一个倍数 $b(d)$，且不同整数选取的倍数互不相同。令 $f_0(n)$ 为采用同一匹配要求时的最小右端点，其中只对每个素因子 $p$ 都满足 $p\\le\\log n$ 的整数 $d$ 选取倍数。\n\n使 $f_0(n)=f(n)$ 的正整数 $n$ 所成的集合是否具有自然密度一？换言之，当 $X$ 取正整数并趋于无穷时，下列极限是否成立？\n\n$$\n\\lim_{X\\to\\infty}\\frac{\\#\\bigl\\{n\\in\\mathbb{N}\\mid 1\\le n\\le X,\\ f_0(n)=f(n)\\bigr\\}}{X}=1.\n$$",
+          "title": "光滑数匹配与完整匹配的右端点是否对几乎所有正整数相等",
+          "value": "本命题对应原文关于几乎所有整数的一问，把它明确为两个最小匹配右端点相等的正整数集合具有自然密度一。原文还另问这两个右端点是否对所有充分大的整数相等。"
+        }
+      }
+    }
+  }
 }
